@@ -6,8 +6,8 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class MascotasApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(MascotasApplication.class, args);
-	}
-
+    public static void main(String[] args) {
+        SpringApplication.run(MascotasApplication.class, args);
+        System.out.println(" Servidor iniciado en http://localhost:8080");
+    }
 }
